@@ -1,0 +1,3111 @@
+[
+  {
+    "id": 1,
+    "week": 9,
+    "topic": "Concepto de proyecto",
+    "question": "¿Qué características distinguen a un proyecto según la definición del PMI?",
+    "options": [
+      "A. Se limita a operaciones repetitivas permanentes",
+      "B. Busca producir un resultado único",
+      "C. Tiene inicio y fin definidos",
+      "D. Carece de objetivos específicos",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "Un proyecto es temporal y crea un producto, servicio o resultado único.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        14
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "week": 9,
+    "topic": "Características",
+    "question": "¿Qué elementos caracterizan a un proyecto en la presentación?",
+    "options": [
+      "A. Meta",
+      "B. Alcance",
+      "C. Costo",
+      "D. Tiempo",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Los cuatro elementos descritos son tiempo, meta, alcance y costo.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        15
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "week": 9,
+    "topic": "Roles",
+    "question": "¿Qué funciones corresponden al director del proyecto?",
+    "options": [
+      "A. Comunicar el progreso",
+      "B. Ser necesariamente el principal financiador",
+      "C. Gestionar el plan y el alcance",
+      "D. Coordinar al equipo",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El director lidera, coordina y gestiona el ciclo de vida; el patrocinador proporciona financiación y respaldo.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        18
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "week": 9,
+    "topic": "Roles",
+    "question": "¿Qué responsabilidades corresponden al patrocinador?",
+    "options": [
+      "A. Ejecutar personalmente todas las tareas técnicas",
+      "B. Apoyar la financiación",
+      "C. Autorizar el inicio",
+      "D. Alinear el proyecto con los objetivos estratégicos",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El patrocinador da respaldo, financiamiento y dirección estratégica.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        18
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "week": 9,
+    "topic": "Interesados",
+    "question": "¿Quiénes pueden ser interesados en un proyecto?",
+    "options": [
+      "A. Solo los programadores contratados",
+      "B. Solo quienes aportan dinero",
+      "C. Grupos capaces de influir en el proyecto",
+      "D. Personas impactadas por el resultado",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Los interesados pueden influir en el proyecto o resultar afectados por él.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        18
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "week": 9,
+    "topic": "Liderazgo",
+    "question": "¿Qué dimensiones del rol del director aparecen en el esquema de clase?",
+    "options": [
+      "A. Desempeño",
+      "B. Habilidades interpersonales",
+      "C. Conocimiento",
+      "D. Actitud",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El diagrama relaciona conocimiento, habilidades interpersonales, desempeño y actitud.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        19
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "week": 9,
+    "topic": "Ciclo de vida",
+    "question": "¿Qué relación muestra el esquema entre ejecución y monitoreo y control?",
+    "options": [
+      "A. Son fases que excluyen una a la otra",
+      "B. La ejecución siempre termina antes de iniciar el control",
+      "C. El monitoreo comienza únicamente después del cierre",
+      "D. Pueden desarrollarse en paralelo",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El seguimiento se desarrolla paralelamente a la ejecución.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        20,
+        24
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "week": 9,
+    "topic": "Inicio",
+    "question": "¿Qué actividades se asocian con la fase de inicio?",
+    "options": [
+      "A. Seleccionar al gerente del proyecto",
+      "B. Formalizar la aceptación final de los entregables",
+      "C. Definir propósito y objetivos",
+      "D. Elaborar el caso de negocio",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La fase de inicio fija el propósito, justifica el negocio y selecciona al gerente.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        21
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "week": 9,
+    "topic": "Planificación",
+    "question": "¿Qué se realiza durante la planificación?",
+    "options": [
+      "A. Firmar la aceptación definitiva de los productos terminados",
+      "B. Definir recursos y riesgos",
+      "C. Organizar tareas y equipo",
+      "D. Preparar el plan de gestión",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La planificación organiza el trabajo y establece cómo gestionar el proyecto.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        22
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "week": 9,
+    "topic": "Ejecución",
+    "question": "¿Qué acciones son propias de la ejecución?",
+    "options": [
+      "A. Motivar al equipo y resolver problemas",
+      "B. Evitar toda comunicación hasta el cierre",
+      "C. Mantener una comunicación efectiva",
+      "D. Crear los entregables previstos",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "En la ejecución se produce el trabajo y el director facilita su realización.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        23
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "week": 9,
+    "topic": "Monitoreo",
+    "question": "¿Qué tareas corresponden al monitoreo y control?",
+    "options": [
+      "A. Detectar problemas técnicos y sobrecostos",
+      "B. Corregir desviaciones",
+      "C. Declarar el éxito sin revisar el progreso",
+      "D. Vigilar tiempo, costo y alcance",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El seguimiento permite identificar y corregir diferencias frente al plan.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        24
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "week": 9,
+    "topic": "Cierre",
+    "question": "¿Cuáles son actividades del cierre del proyecto?",
+    "options": [
+      "A. Documentar lecciones aprendidas",
+      "B. Formalizar la finalización",
+      "C. Iniciar el caso de negocio como primera actividad",
+      "D. Obtener aprobación y entregar resultados",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El cierre formaliza entregables y recoge aprendizajes.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        25
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "week": 9,
+    "topic": "Principios y dominios",
+    "question": "¿Cuáles afirmaciones describen correctamente los principios del enfoque presentado?",
+    "options": [
+      "A. Son exclusivamente indicadores numéricos de costos",
+      "B. Se presentan exactamente 8 principios",
+      "C. Son lineamientos que orientan decisiones y comportamiento",
+      "D. Se presentan 12 principios",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La clase distingue 12 principios de 8 dominios de desempeño.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        26,
+        28
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "week": 9,
+    "topic": "Principios y dominios",
+    "question": "¿Cuáles aparecen entre los dominios de desempeño del proyecto?",
+    "options": [
+      "A. Entrega",
+      "B. Planificación",
+      "C. Rentabilidad contable como dominio independiente",
+      "D. Interesados",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El esquema incluye interesados, planificación, entrega y otros cinco dominios.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        27,
+        28
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "week": 9,
+    "topic": "Alcance",
+    "question": "¿Cuál es el propósito de gestionar el alcance?",
+    "options": [
+      "A. Aprobar automáticamente todas las solicitudes",
+      "B. Sustituir el presupuesto por el cronograma",
+      "C. Definir qué se incluye",
+      "D. Controlar qué queda excluido",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Gestionar el alcance delimita el trabajo incluido y excluido.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        29
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "week": 9,
+    "topic": "Alcance SMART",
+    "question": "¿Qué requisitos son concretos en el ejemplo de contratación musical?",
+    "options": [
+      "A. Música jazz y clásica",
+      "B. Cuatro horas, de 9 p. m. a 1 a. m.",
+      "C. Música agradable sin mayor especificación",
+      "D. Descansos de diez minutos cada hora",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Las condiciones cuantificables y específicas contrastan con una descripción ambigua.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        31,
+        32
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "week": 9,
+    "topic": "Caso aplicación de salud",
+    "question": "¿Qué elementos se incluyen en el alcance del caso de la aplicación móvil de salud?",
+    "options": [
+      "A. Fabricación de dispositivos médicos",
+      "B. Lanzamiento y soporte inicial",
+      "C. Pruebas y validaciones",
+      "D. Capacitación y documentación",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El alcance incluye las actividades de software, pruebas, lanzamiento y apoyo inicial.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        33,
+        34
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "week": 9,
+    "topic": "Exclusiones",
+    "question": "¿Cuál de las siguientes actividades está incluida en el alcance del caso de salud?",
+    "options": [
+      "A. Fabricar hardware clínico propio",
+      "B. Integrar sistemas no especificados",
+      "C. Desarrollar dispositivos médicos",
+      "D. Realizar mejoras futuras después de la fase de lanzamiento",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      4
+    ],
+    "noneOption": 4,
+    "explanation": "Todas las alternativas se encuentran fuera de los límites definidos.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        34
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "week": 9,
+    "topic": "Costos",
+    "question": "¿Qué implica gestionar el costo del proyecto?",
+    "options": [
+      "A. Excluir las contingencias de toda planificación",
+      "B. Controlar el gasto frente al presupuesto aprobado",
+      "C. Estimar los costos",
+      "D. Presupuestar los recursos",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La gestión de costos comprende estimación, presupuesto y control, y el esquema contempla reservas.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        35,
+        36
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "week": 9,
+    "topic": "Presupuesto",
+    "question": "En el presupuesto de la aplicación de salud, ¿qué afirmaciones son correctas?",
+    "options": [
+      "A. La reserva para imprevistos es USD 8 000",
+      "B. Las pruebas son la partida de USD 40 000",
+      "C. El total estimado es USD 88 000",
+      "D. El desarrollo se estima en USD 40 000",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La tabla asigna 40 000 al desarrollo, 8 000 a contingencias y 88 000 al total.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        37
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "week": 9,
+    "topic": "Cronograma",
+    "question": "Según las dependencias del caso de salud, ¿qué actividades deben completarse antes del lanzamiento?",
+    "options": [
+      "A. Diseño y desarrollo",
+      "B. Análisis de requisitos",
+      "C. Los 90 días de soporte posterior al lanzamiento",
+      "D. Pruebas y capacitación",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El soporte inicial comienza después de la implementación; las demás actividades la preceden.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        39
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "week": 9,
+    "topic": "Triple restricción",
+    "question": "Si el cliente aumenta el alcance de una aplicación manteniendo la calidad, ¿qué consecuencias contempla la triple restricción?",
+    "options": [
+      "A. El presupuesto disminuye necesariamente",
+      "B. El cronograma se reduce necesariamente",
+      "C. Puede aumentar el tiempo",
+      "D. Puede aumentar el costo",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Ampliar las funcionalidades puede exigir más plazo y/o recursos.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        41,
+        43
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "week": 9,
+    "topic": "Ruta crítica",
+    "question": "¿Qué sucede si se retrasa una actividad de la ruta crítica sin acciones compensatorias?",
+    "options": [
+      "A. El retraso es siempre irrelevante",
+      "B. La ruta crítica deja de relacionarse con el plazo",
+      "C. Se afecta la duración total del proyecto",
+      "D. Puede ser necesario gestionar cambios de cronograma, costo o recursos",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La ruta crítica determina la duración; afectarla puede generar control de cambios.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        45,
+        46
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "week": 9,
+    "topic": "Acta de constitución",
+    "question": "¿Cuál de estas funciones corresponde al acta de constitución del proyecto?",
+    "options": [
+      "A. Registrar exclusivamente las facturas pagadas",
+      "B. Autorizar cambios sin ninguna evaluación",
+      "C. Certificar que todas las pruebas finales ya fueron aprobadas",
+      "D. Sustituir todos los documentos técnicos detallados",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      4
+    ],
+    "noneOption": 4,
+    "explanation": "El acta formaliza el inicio, autoridad, objetivos y requisitos de alto nivel; ninguna opción describe esa función.",
+    "source": {
+      "archivo": "(09-1) MatClase 09 - FEBTIII - Gestion de Proyectos (1).pdf",
+      "paginas": [
+        47,
+        48,
+        49,
+        50
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "week": 10,
+    "topic": "Seguimiento",
+    "question": "¿Qué fallas se observan en el caso SmartFood de la app fantasma?",
+    "options": [
+      "A. Falta de verificación de integración entre componentes",
+      "B. Reportes que no reflejaban el estado real",
+      "C. Validación integral exitosa antes de promocionar la app",
+      "D. Lanzamiento tardío y sobrecostos",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El caso ilustra el impacto de reportar avances ficticios y trabajar sin coordinación.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        12,
+        13
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "week": 10,
+    "topic": "Control de desempeño",
+    "question": "¿Qué acciones permiten gestionar las desviaciones de un proyecto?",
+    "options": [
+      "A. Aplicar medidas correctivas",
+      "B. Comparar datos reales con objetivos",
+      "C. Identificar causas",
+      "D. Ocultar indicadores desfavorables",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "El control consiste en comparar, diagnosticar y corregir.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        14,
+        15
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "week": 10,
+    "topic": "Métricas",
+    "question": "¿Qué prácticas recomienda la clase para aplicar métricas?",
+    "options": [
+      "A. Medir sin establecer objetivos",
+      "B. Usar solo el diagrama de Gantt como medición suficiente",
+      "C. Establecer metas específicas y alcanzables",
+      "D. Registrar el progreso regularmente",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El Gantt ayuda, pero no basta para medir adecuadamente el rendimiento.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        16
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "week": 10,
+    "topic": "Valor ganado",
+    "question": "¿Qué representa el valor planificado (PV)?",
+    "options": [
+      "A. El trabajo efectivamente completado",
+      "B. El costo real incurrido",
+      "C. El trabajo que debía completarse hasta la fecha de medición",
+      "D. El saldo de caja del negocio",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "PV expresa el trabajo esperado de acuerdo con el plan.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        17,
+        18
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "week": 10,
+    "topic": "Valor ganado",
+    "question": "¿Qué representa el valor ganado (EV)?",
+    "options": [
+      "A. El valor del trabajo realmente completado hasta la fecha",
+      "B. La tasa interna de retorno",
+      "C. El costo de todo el trabajo pendiente",
+      "D. El presupuesto futuro no ejecutado",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0
+    ],
+    "noneOption": 4,
+    "explanation": "EV representa el avance obtenido, valorado con referencia al plan.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        18
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "week": 10,
+    "topic": "SV",
+    "question": "¿Qué expresiones describen correctamente la variación del cronograma?",
+    "options": [
+      "A. SV positiva indica adelanto",
+      "B. SV = EV - PV",
+      "C. SV negativa indica atraso",
+      "D. SV = EV / AC",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "La variación compara el trabajo ganado con el planificado mediante una diferencia.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        17,
+        18
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "week": 10,
+    "topic": "SPI",
+    "question": "¿Cuáles afirmaciones sobre el índice de desempeño del cronograma son correctas?",
+    "options": [
+      "A. SPI mide exclusivamente el gasto",
+      "B. SPI menor que 1 indica retraso",
+      "C. SPI mayor que 1 indica adelanto",
+      "D. SPI = EV / PV",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "SPI expresa la eficiencia respecto al trabajo planificado.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        19,
+        20
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "week": 10,
+    "topic": "Ejercicio QR",
+    "question": "Al día 20, PV = 20 días y EV = 18 días. ¿Qué resultados corresponden al caso?",
+    "options": [
+      "A. SV = -2 días de esfuerzo",
+      "B. SPI = 0,90",
+      "C. El proyecto está adelantado",
+      "D. SPI = 1,11",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "noneOption": 4,
+    "explanation": "Las fórmulas simplificadas del ejemplo dan 18 - 20 = -2 y 18 / 20 = 0,90.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        21,
+        22,
+        23
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "week": 10,
+    "topic": "Ejercicio QR",
+    "question": "El backend tenía 5 días planificados y se completó al 60 %. ¿Cuánto esfuerzo se ganó en esa tarea?",
+    "options": [
+      "A. 3 días",
+      "B. 2 días",
+      "C. 5 días",
+      "D. 8 días",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0
+    ],
+    "noneOption": 4,
+    "explanation": "El valor ganado es 5 × 0,60 = 3 días.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        21,
+        22
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "week": 10,
+    "topic": "CV",
+    "question": "¿Qué afirmaciones corresponden a la variación del costo (CV)?",
+    "options": [
+      "A. Se calcula como EV - AC",
+      "B. Permite detectar desviaciones respecto al valor del trabajo",
+      "C. Una CV negativa indica ahorro",
+      "D. Es igual a PV / EV",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "noneOption": 4,
+    "explanation": "CV compara el valor del trabajo completado con el costo real.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        25,
+        26
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "week": 10,
+    "topic": "CV",
+    "question": "Si EV = USD 15 000 y AC = USD 16 500, ¿cuáles conclusiones son correctas?",
+    "options": [
+      "A. Existe un ahorro de USD 1 500",
+      "B. Se ha gastado más que el valor del trabajo obtenido",
+      "C. CV = -USD 1 500",
+      "D. CV = +USD 1 500",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "La fórmula EV - AC da -1 500; el signo negativo evidencia sobrecosto.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        26,
+        29,
+        30
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "week": 10,
+    "topic": "CPI",
+    "question": "¿Qué afirmaciones describen al CPI?",
+    "options": [
+      "A. Un CPI menor a 1 indica ahorro",
+      "B. Mide eficiencia de gasto",
+      "C. Se calcula EV / AC",
+      "D. Un CPI mayor a 1 indica eficiencia favorable",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "CPI compara el valor generado por cada unidad monetaria gastada.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        27,
+        28,
+        31
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "week": 10,
+    "topic": "CPI",
+    "question": "Con EV = 15 000 y AC = 16 500, ¿qué significa el CPI aproximado de 0,91?",
+    "options": [
+      "A. El gasto es ineficiente frente al plan de valor",
+      "B. El costo real es menor que el valor ganado",
+      "C. Se generan aproximadamente 0,91 unidades de valor por cada unidad gastada",
+      "D. Se genera 1,10 de valor por cada unidad gastada",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "15 000 / 16 500 ≈ 0,91, por debajo de 1.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        31
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "week": 10,
+    "topic": "Indicadores combinados",
+    "question": "Si PV = 100, EV = 80 y AC = 100, ¿cuál resultado es correcto?",
+    "options": [
+      "A. SPI = 1,25",
+      "B. SV = 20",
+      "C. CPI = 1,25",
+      "D. CV = 20",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      4
+    ],
+    "noneOption": 4,
+    "explanation": "SV y CV son -20; SPI y CPI son 0,8. Ninguna alternativa coincide.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        17,
+        20,
+        26,
+        28
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "week": 10,
+    "topic": "Cierre",
+    "question": "¿Qué acciones pertenecen al cierre formal?",
+    "options": [
+      "A. Transferir responsabilidades a operaciones",
+      "B. Validar criterios de aceptación",
+      "C. Mantener indefinidamente abiertos todos los acuerdos",
+      "D. Obtener aprobación final del patrocinador",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El cierre formaliza la aceptación, comunica el fin y transfiere responsabilidades.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        32,
+        33,
+        34,
+        35
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "week": 10,
+    "topic": "Lecciones aprendidas",
+    "question": "¿Qué prácticas contribuyen a las lecciones aprendidas?",
+    "options": [
+      "A. Documentar qué funcionó",
+      "B. Eliminar evidencias de problemas",
+      "C. Impedir que el equipo comparta experiencias",
+      "D. Discutir qué se puede mejorar",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La reflexión documentada permite aprovechar experiencias y mejorar.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        35
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "week": 10,
+    "topic": "Proyectos no tradicionales",
+    "question": "¿Qué caracteriza a los proyectos no tradicionales del material?",
+    "options": [
+      "A. Equipos multidisciplinarios",
+      "B. Secuencia rígida y requisitos necesariamente inmutables",
+      "C. Alta incertidumbre",
+      "D. Requisitos que evolucionan",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Estos proyectos requieren adaptación debido a cambios y baja predictibilidad.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        36,
+        37,
+        38
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "week": 10,
+    "topic": "Principios Agile",
+    "question": "¿Cuáles son principios Agile expuestos en clase?",
+    "options": [
+      "A. Colaboración diaria entre negocio y desarrollo",
+      "B. Aceptar cambios en requisitos",
+      "C. Entrega temprana y continua de software valioso",
+      "D. Software funcionando como medida de progreso",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Los cuatro principios aparecen expresamente en la diapositiva.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        39
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "week": 10,
+    "topic": "Agile vs cascada",
+    "question": "¿Qué diferencia al enfoque ágil del tradicional mostrado?",
+    "options": [
+      "A. El enfoque tradicional se representa mediante una secuencia de fases",
+      "B. El ágil requiere congelar todos los requisitos desde el inicio",
+      "C. El ágil incorpora iteraciones",
+      "D. El tradicional se representa mediante ciclos de demos en cada sprint",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "El esquema contrasta fases secuenciales con ciclos iterativos.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        40,
+        41,
+        44
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "week": 10,
+    "topic": "Planificación Agile",
+    "question": "¿Qué prácticas son compatibles con la planificación ágil?",
+    "options": [
+      "A. Ajustar prioridades durante la ejecución",
+      "B. Obtener resultados parciales tempranos",
+      "C. Esperar un plan completo e inmutable antes de actuar",
+      "D. Comenzar con planificación inicial limitada",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La planificación ágil es adaptable y permite iniciar antes de detallar todo.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        41,
+        42,
+        45
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "week": 10,
+    "topic": "Iteraciones",
+    "question": "¿Qué beneficios aporta el trabajo iterativo?",
+    "options": [
+      "A. Revisión continua del progreso",
+      "B. Evaluación y ajuste del producto",
+      "C. Retroalimentación frecuente",
+      "D. Eliminar la necesidad de probar el software",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "Las iteraciones facilitan demos, pruebas, aprendizaje y reducción de riesgos.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        47,
+        48,
+        49,
+        50
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "week": 10,
+    "topic": "Roles Agile",
+    "question": "Según la presentación, ¿qué corresponde al cliente?",
+    "options": [
+      "A. Validar cada iteración",
+      "B. Programar por obligación todo el producto",
+      "C. Proporcionar retroalimentación continua",
+      "D. Definir requisitos",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El cliente participa definiendo, validando y retroalimentando el producto.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        52
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "week": 10,
+    "topic": "Roles Agile",
+    "question": "¿Qué corresponde al equipo de desarrollo en la descripción de clase?",
+    "options": [
+      "A. Asesorar técnicamente sobre cambios y riesgos",
+      "B. Sustituir al cliente en la validación de necesidades",
+      "C. Autorizar en exclusiva toda la financiación",
+      "D. Crear el producto",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El equipo desarrolla el producto y aporta criterio técnico.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        52
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "week": 10,
+    "topic": "Enfoque híbrido",
+    "question": "¿Qué describe el enfoque híbrido planteado en la conclusión de clase?",
+    "options": [
+      "A. Eliminar la gestión y seguimiento del proyecto",
+      "B. Excluir totalmente las prácticas ágiles",
+      "C. Impedir que existan prácticas tradicionales",
+      "D. Usar únicamente cascada sin adaptación",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      4
+    ],
+    "noneOption": 4,
+    "explanation": "El enfoque híbrido combina elementos tradicionales y ágiles; ninguna alternativa representa esa combinación.",
+    "source": {
+      "archivo": "(10-1) MatClase-1-FEBTIII-Gestion de Proyectos.pdf",
+      "paginas": [
+        55,
+        62
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "week": 11,
+    "topic": "Plan de financiamiento",
+    "question": "¿Qué objetivos cumple el plan de financiamiento de una startup?",
+    "options": [
+      "A. Definir cómo obtener y administrar recursos económicos",
+      "B. Garantizar que nunca existan pérdidas",
+      "C. Contribuir a la viabilidad económica",
+      "D. Informar a inversionistas y apoyar decisiones",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El plan describe obtención y gestión de recursos y sirve para decidir e informar.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        13,
+        14
+      ]
+    }
+  },
+  {
+    "id": 50,
+    "week": 11,
+    "topic": "Fundraising",
+    "question": "¿Qué significa fundraising en el contexto de la presentación?",
+    "options": [
+      "A. Captación de recursos, principalmente financieros",
+      "B. Calcular únicamente el costo de producción",
+      "C. Eliminar la participación de inversionistas",
+      "D. Registrar solo los egresos históricos",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0
+    ],
+    "noneOption": 4,
+    "explanation": "El fundraising se refiere a la captación de recursos.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        14
+      ]
+    }
+  },
+  {
+    "id": 51,
+    "week": 11,
+    "topic": "Elementos del plan",
+    "question": "¿Qué elementos clave debe considerar el plan de financiamiento?",
+    "options": [
+      "A. Fuentes de financiamiento",
+      "B. Capital inicial necesario",
+      "C. Rentabilidad y plazo de recuperación",
+      "D. Estrategia de uso de fondos",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La diapositiva incluye esos cuatro componentes.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        15
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "week": 11,
+    "topic": "Capital inicial",
+    "question": "Si una startup necesita S/ 150 000 y los inversionistas ángeles aportan 70 %, ¿qué montos corresponden al ejemplo?",
+    "options": [
+      "A. Fondos propios: S/ 150 000",
+      "B. Fondos propios: S/ 45 000",
+      "C. Inversionistas: S/ 45 000",
+      "D. Inversionistas: S/ 105 000",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El 70 % de 150 000 es 105 000; el 30 % es 45 000.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        15
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "week": 11,
+    "topic": "Modelo financiero",
+    "question": "¿Qué elementos forman parte de la información básica del modelo financiero?",
+    "options": [
+      "A. Balance general",
+      "B. Flujo de caja",
+      "C. Indicadores financieros",
+      "D. Estado de resultados",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Los cuatro elementos se incluyen en la información básica del modelo.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        16
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "week": 11,
+    "topic": "Supuestos",
+    "question": "¿Qué afirmaciones acerca de los supuestos financieros son correctas?",
+    "options": [
+      "A. Deben sustentarse en información que valide los números",
+      "B. Estructuran el modelo financiero",
+      "C. No influyen en las proyecciones",
+      "D. Pueden reemplazarse por números arbitrarios sin respaldo",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "noneOption": 4,
+    "explanation": "Los supuestos sustentados permiten construir el modelo de manera coherente.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        16
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "week": 11,
+    "topic": "Estado de resultados",
+    "question": "¿Qué utilidad tiene el presupuesto del estado de resultados?",
+    "options": [
+      "A. Impedir la medición de ingresos y egresos",
+      "B. Comparar resultados reales con lo presupuestado",
+      "C. Facilitar planificación y decisiones",
+      "D. Mostrar solamente una fotografía de activos y pasivos a una fecha",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "El estado de resultados analiza operaciones de un período y permite comparar con el presupuesto.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        17
+      ]
+    }
+  },
+  {
+    "id": 56,
+    "week": 11,
+    "topic": "Balance general",
+    "question": "¿Cuáles son activos según los ejemplos de la presentación?",
+    "options": [
+      "A. Inventario",
+      "B. Efectivo",
+      "C. Préstamos por pagar",
+      "D. Cuentas por cobrar",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Los activos son recursos de la empresa; las deudas son pasivos.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        18
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "week": 11,
+    "topic": "Balance general",
+    "question": "¿Qué conceptos se clasifican como pasivos?",
+    "options": [
+      "A. Préstamos pendientes",
+      "B. Cuentas por pagar",
+      "C. Inventario disponible",
+      "D. Efectivo en caja",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "noneOption": 4,
+    "explanation": "Los pasivos son obligaciones o deudas.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        18
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "week": 11,
+    "topic": "Flujo de caja",
+    "question": "¿Cuáles son componentes del flujo de caja según el material?",
+    "options": [
+      "A. Saldo neto",
+      "B. Ingresos",
+      "C. Egresos",
+      "D. Tasa de adopción de usuarios como componente monetario directo",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "El flujo incluye entradas, salidas y su diferencia.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        20
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "week": 11,
+    "topic": "Ingresos y egresos",
+    "question": "¿Qué partidas se consideran egresos en el ejemplo de flujo de caja?",
+    "options": [
+      "A. Impuestos",
+      "B. Gastos operativos",
+      "C. Costos de producción",
+      "D. Ingresos por suscripciones",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "Los costos, impuestos y gastos son salidas; las suscripciones generan entradas.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        20
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "week": 11,
+    "topic": "Saldo neto",
+    "question": "Una startup recibe S/ 18 000 y paga S/ 12 500 durante el mes. ¿Qué saldo neto tiene?",
+    "options": [
+      "A. S/ 30 500",
+      "B. S/ 12 500",
+      "C. S/ 5 500",
+      "D. S/ -5 500",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "El saldo neto es ingresos menos egresos: 18 000 - 12 500.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        20
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "week": 11,
+    "topic": "Proyección de ventas",
+    "question": "¿Para qué sirve una proyección de ingresos por ventas?",
+    "options": [
+      "A. Ayudar a atraer inversionistas",
+      "B. Evaluar la rentabilidad potencial",
+      "C. Garantizar que las ventas proyectadas ocurrirán exactamente",
+      "D. Planificar ingresos, gastos e inversiones futuras",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La proyección apoya planificación y evaluación, pero no asegura el resultado real.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        21
+      ]
+    }
+  },
+  {
+    "id": 62,
+    "week": 11,
+    "topic": "Indicadores financieros",
+    "question": "¿Qué utilidad atribuye la presentación a los indicadores financieros?",
+    "options": [
+      "A. Identificar áreas de mejora",
+      "B. Medir exclusivamente satisfacción del usuario",
+      "C. Sustituir todo registro de flujos de caja",
+      "D. Evaluar la salud financiera",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Los indicadores ayudan a analizar el desempeño financiero y detectar mejoras.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        23
+      ]
+    }
+  },
+  {
+    "id": 63,
+    "week": 11,
+    "topic": "VAN",
+    "question": "¿Qué afirmaciones sobre el valor actual neto son correctas?",
+    "options": [
+      "A. Considera el valor presente de los flujos futuros",
+      "B. Un VAN positivo indica rentabilidad según el criterio presentado",
+      "C. Se expresa exclusivamente como porcentaje",
+      "D. Un VAN negativo recomienda invertir",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "noneOption": 4,
+    "explanation": "El VAN mide valor monetario actualizado; un resultado positivo es favorable.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        24
+      ]
+    }
+  },
+  {
+    "id": 64,
+    "week": 11,
+    "topic": "Tasa de descuento",
+    "question": "¿Qué representa la tasa de descuento en el análisis del VAN?",
+    "options": [
+      "A. Costo de oportunidad del dinero",
+      "B. Riesgo de la inversión",
+      "C. Cantidad de trabajadores del proyecto",
+      "D. Total de ventas sin actualizar",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "noneOption": 4,
+    "explanation": "La tasa sirve para traer flujos futuros a valor presente y refleja costo de oportunidad y riesgo.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        24
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "week": 11,
+    "topic": "Cálculo VAN",
+    "question": "En un ejercicio nuevo con inversión inicial de S/ 10 000 y un único flujo de S/ 12 100 al año 1, a una tasa del 10 %, ¿cuál es el VAN?",
+    "options": [
+      "A. S/ 1 000",
+      "B. S/ 2 100",
+      "C. S/ 12 100",
+      "D. S/ -1 000",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0
+    ],
+    "noneOption": 4,
+    "explanation": "12 100 / 1,10 - 10 000 = 1 000.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        24,
+        28
+      ]
+    }
+  },
+  {
+    "id": 66,
+    "week": 11,
+    "topic": "TIR",
+    "question": "¿Qué propiedades corresponden a la TIR?",
+    "options": [
+      "A. Es la tasa de descuento que hace que el VAN sea cero",
+      "B. Es una tasa expresada en porcentaje",
+      "C. Es el número de años de recuperación",
+      "D. Es el valor contable de los activos",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "noneOption": 4,
+    "explanation": "La TIR iguala el valor presente de entradas y salidas.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        25
+      ]
+    }
+  },
+  {
+    "id": 67,
+    "week": 11,
+    "topic": "Criterio TIR",
+    "question": "Una inversión tiene TIR de 18 % y tasa de descuento de 10 %. ¿Qué indica el criterio de clase?",
+    "options": [
+      "A. La inversión debe rechazarse por la TIR",
+      "B. La inversión es aceptable según ese indicador",
+      "C. La TIR supera la rentabilidad mínima requerida",
+      "D. La TIR es inferior al costo de oportunidad",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "18 % supera 10 %; según el criterio TIR la inversión es aceptable.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        26
+      ]
+    }
+  },
+  {
+    "id": 68,
+    "week": 11,
+    "topic": "Criterio TIR",
+    "question": "Si la TIR es 8 % y la tasa de descuento 12 %, ¿cuál de las afirmaciones es correcta?",
+    "options": [
+      "A. La tasa de descuento es inferior a 8 %",
+      "B. El proyecto debe aceptarse por tener TIR superior al 12 %",
+      "C. La TIR es igual a la tasa de descuento",
+      "D. La TIR supera el mínimo requerido",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      4
+    ],
+    "noneOption": 4,
+    "explanation": "La TIR de 8 % es menor al 12 % y el criterio indica rechazo; ninguna afirmación es correcta.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        26
+      ]
+    }
+  },
+  {
+    "id": 69,
+    "week": 11,
+    "topic": "Payback",
+    "question": "Una inversión de S/ 100 000 genera S/ 25 000 de flujo anual constante. ¿Cuándo se recupera?",
+    "options": [
+      "A. En seis meses",
+      "B. En dos años",
+      "C. En cinco años",
+      "D. En cuatro años",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "100 000 / 25 000 = 4 años.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        27
+      ]
+    }
+  },
+  {
+    "id": 70,
+    "week": 11,
+    "topic": "Payback",
+    "question": "En el caso de S/ 50 000 invertidos, tras tres años se recuperan S/ 45 000. El cuarto año genera S/ 10 000. ¿Qué afirmaciones son correctas?",
+    "options": [
+      "A. La recuperación ocurre a los 3,5 años suponiendo flujo uniforme",
+      "B. Faltan recuperar S/ 5 000 al finalizar el tercer año",
+      "C. La inversión se recuperó en el tercer año",
+      "D. Faltan S/ 15 000 al final del tercer año",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "noneOption": 4,
+    "explanation": "La fracción del cuarto año es 5 000 / 10 000 = 0,5.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        32,
+        33
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "week": 11,
+    "topic": "Casos de evaluación",
+    "question": "¿Qué condiciones de financiación se mencionan en los casos de clase?",
+    "options": [
+      "A. GreenBite: TIR superior al 15 % para financiación bancaria preferencial",
+      "B. GreenBite recibe financiación preferencial con cualquier TIR negativa",
+      "C. EcoClean: TIR superior al 14 % para que el fondo considere financiar la mitad",
+      "D. TechNova: TIR superior al 16 % para aporte de S/ 75 000",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Los umbrales de los tres casos son 15 %, 14 % y 16 %, respectivamente.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        34,
+        36,
+        38
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "week": 11,
+    "topic": "Financiamiento externo",
+    "question": "Si se modifica la fuente de financiación sin cambiar los flujos operativos del proyecto, ¿cuál afirmación describe necesariamente su VAN y TIR intrínsecos?",
+    "options": [
+      "A. Ambos pasan a cero",
+      "B. La TIR se iguala necesariamente a la tasa de descuento",
+      "C. El VAN se convierte siempre en negativo",
+      "D. Ambos se duplican automáticamente",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      4
+    ],
+    "noneOption": 4,
+    "explanation": "Las diapositivas distinguen la rentabilidad intrínseca de la estructura de financiación; ninguna de las opciones es válida.",
+    "source": {
+      "archivo": "(11-1) MatClase-11-FEBTIII-Plan Financiero.pdf",
+      "paginas": [
+        37,
+        39
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "week": 12,
+    "topic": "Activos de información",
+    "question": "¿Qué elementos se relacionan con los activos de TI y su protección?",
+    "options": [
+      "A. Solo la publicidad impresa de la empresa",
+      "B. Datos e información",
+      "C. Equipamiento informático",
+      "D. Aplicaciones y software de base",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El esquema de activos vincula datos, software, hardware, servicios y otros recursos con los procesos institucionales.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        13,
+        14
+      ]
+    }
+  },
+  {
+    "id": 74,
+    "week": 12,
+    "topic": "Seguridad informática",
+    "question": "¿Qué objetivos persigue la seguridad informática empresarial?",
+    "options": [
+      "A. Cumplir requisitos legales y contractuales",
+      "B. Permitir acceso indiscriminado a datos sensibles",
+      "C. Proteger datos de clientes y empresa",
+      "D. Prevenir fallas de sistemas",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La seguridad protege información, continuidad, propiedad intelectual y cumplimiento.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        14,
+        15
+      ]
+    }
+  },
+  {
+    "id": 75,
+    "week": 12,
+    "topic": "Tríada CIA",
+    "question": "¿Cuáles son los tres objetivos principales de seguridad de la información?",
+    "options": [
+      "A. Integridad",
+      "B. Rentabilidad",
+      "C. Confidencialidad",
+      "D. Disponibilidad",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La tríada presentada se compone de confidencialidad, integridad y disponibilidad.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        16
+      ]
+    }
+  },
+  {
+    "id": 76,
+    "week": 12,
+    "topic": "Confidencialidad",
+    "question": "Si una empresa evita que personas no autorizadas consulten datos de clientes, ¿qué objetivo protege directamente?",
+    "options": [
+      "A. Tiempo de recuperación financiero",
+      "B. Integridad exclusivamente",
+      "C. Confidencialidad",
+      "D. Disponibilidad exclusivamente",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "La confidencialidad limita el acceso a quienes tienen autorización.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        16
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "week": 12,
+    "topic": "Integridad",
+    "question": "¿Qué situaciones comprometen directamente la integridad?",
+    "options": [
+      "A. Disponibilidad normal del sistema",
+      "B. Manipulación indebida de datos de clientes",
+      "C. Alteración no autorizada de una factura",
+      "D. Consulta autorizada de un registro sin modificarlo",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "La integridad busca evitar alteraciones no autorizadas.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        16
+      ]
+    }
+  },
+  {
+    "id": 78,
+    "week": 12,
+    "topic": "Disponibilidad",
+    "question": "Si el portal no puede consultarse cuando los usuarios autorizados lo necesitan, ¿qué objetivo se afecta directamente?",
+    "options": [
+      "A. No repudio exclusivamente",
+      "B. Disponibilidad",
+      "C. Confidencialidad exclusivamente",
+      "D. Autenticidad exclusivamente",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1
+    ],
+    "noneOption": 4,
+    "explanation": "La disponibilidad exige que la información esté accesible cuando se necesite.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        16
+      ]
+    }
+  },
+  {
+    "id": 79,
+    "week": 12,
+    "topic": "Dimensiones adicionales",
+    "question": "¿Qué definiciones son correctas según las dimensiones de seguridad mostradas?",
+    "options": [
+      "A. Auditoría: registrar actividad de los sistemas",
+      "B. No repudio: impedir negar una transacción en la que se participó",
+      "C. Trazabilidad: eliminar cualquier rastro de actividad",
+      "D. Autenticación: comprobar la identidad declarada",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La autenticación verifica identidades; no repudio y auditoría apoyan evidencia y seguimiento.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        17,
+        18
+      ]
+    }
+  },
+  {
+    "id": 80,
+    "week": 12,
+    "topic": "Ciberseguridad",
+    "question": "¿Qué elementos protege la ciberseguridad dentro de una organización?",
+    "options": [
+      "A. Activos digitales e infraestructura informática",
+      "B. Únicamente documentos físicos ajenos a sistemas de información",
+      "C. Aplicaciones y bases de datos",
+      "D. Servidores y redes",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La ciberseguridad abarca activos digitales y los sistemas que procesan, almacenan y transportan información.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        19,
+        20
+      ]
+    }
+  },
+  {
+    "id": 81,
+    "week": 12,
+    "topic": "Capas",
+    "question": "¿Qué asociaciones entre capas y elementos son correctas?",
+    "options": [
+      "A. Humana: programadores y usuarios finales",
+      "B. Lógica: sistemas operativos y código",
+      "C. Física: computadores y enrutadores",
+      "D. Humana: procesadores y conmutadores",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "La presentación diferencia componentes físicos, software y personas.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        21,
+        22
+      ]
+    }
+  },
+  {
+    "id": 82,
+    "week": 12,
+    "topic": "Ingeniería social",
+    "question": "¿Qué características corresponden a la ingeniería social?",
+    "options": [
+      "A. Manipular personas para que realicen acciones no habituales",
+      "B. Requiere que la víctima siempre conozca el propósito del atacante",
+      "C. Consiste exclusivamente en dañar hardware físicamente",
+      "D. Buscar información o medios de acceso mediante engaño",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La ingeniería social explota el comportamiento humano para obtener información o acceso.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        23
+      ]
+    }
+  },
+  {
+    "id": 83,
+    "week": 12,
+    "topic": "ISO 27001 y 27002",
+    "question": "¿Cuáles asociaciones entre estándares y finalidad coinciden con la clase?",
+    "options": [
+      "A. ISO 27001: requisitos del SGSI",
+      "B. ISO 27001: gestión exclusiva del presupuesto",
+      "C. ISO 27002: directrices para gestionar la seguridad de la información",
+      "D. ISO 27002: proyección de ingresos",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "ISO 27001 establece requisitos del sistema de gestión; ISO 27002 ofrece directrices.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        26
+      ]
+    }
+  },
+  {
+    "id": 84,
+    "week": 12,
+    "topic": "Seguridad cloud",
+    "question": "¿Qué estándares se presentan relacionados directamente con servicios en la nube?",
+    "options": [
+      "A. ISO 27017",
+      "B. ISO 27018",
+      "C. ISO 27005 como norma exclusiva de infraestructura física cloud",
+      "D. ISO 27032 como norma enfocada específicamente en proveedores cloud",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "noneOption": 4,
+    "explanation": "27017 contempla controles para clientes y proveedores cloud; 27018 aborda protección de datos en cloud.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        26
+      ]
+    }
+  },
+  {
+    "id": 85,
+    "week": 12,
+    "topic": "PDCA",
+    "question": "¿Cuáles son asociaciones correctas del ciclo PDCA expuesto?",
+    "options": [
+      "A. Do: implementar y operar controles",
+      "B. Check: monitorear y evaluar",
+      "C. Act: mantener y mejorar",
+      "D. Plan: establecer el SGSI y analizar riesgos",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Las cuatro asociaciones corresponden al ciclo de mejora continua de la diapositiva.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        27
+      ]
+    }
+  },
+  {
+    "id": 86,
+    "week": 12,
+    "topic": "Normas",
+    "question": "¿Cuál de las siguientes normas se relaciona con la gestión de riesgos de seguridad de la información en el material?",
+    "options": [
+      "A. ISO 27018",
+      "B. ISO 27017",
+      "C. ISO 27002 como norma específica de gestión de riesgos",
+      "D. ISO 27032",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      4
+    ],
+    "noneOption": 4,
+    "explanation": "La norma indicada es ISO 27005:2022, que no figura entre las alternativas A-D.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "id": 87,
+    "week": 12,
+    "topic": "Riesgo y vulnerabilidad",
+    "question": "¿Qué elementos deben examinarse para determinar riesgos de ataque?",
+    "options": [
+      "A. Amenazas a los activos",
+      "B. Solo el valor comercial de la marca",
+      "C. Vulnerabilidades del sistema",
+      "D. Medidas de protección disponibles",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El material vincula el riesgo con amenazas, vulnerabilidades y medidas de protección.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        28,
+        29,
+        33
+      ]
+    }
+  },
+  {
+    "id": 88,
+    "week": 12,
+    "topic": "Amenazas",
+    "question": "¿Qué afirmaciones describen una amenaza según el material?",
+    "options": [
+      "A. Puede afectar activos y datos de diferentes maneras",
+      "B. Es necesariamente una medida de protección",
+      "C. Garantiza el funcionamiento correcto del sistema",
+      "D. Puede originar una violación de seguridad",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Una amenaza es una condición capaz de causar afectaciones a los activos.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        33
+      ]
+    }
+  },
+  {
+    "id": 89,
+    "week": 12,
+    "topic": "Vulnerabilidades",
+    "question": "¿Qué situaciones ejemplifican vulnerabilidades?",
+    "options": [
+      "A. Una política de acceso correctamente aplicada",
+      "B. Un respaldo correctamente protegido y probado",
+      "C. Protección insuficiente de datos sensibles",
+      "D. Defectos de diseño o implementación que facilitan un ataque",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Una vulnerabilidad es una debilidad que permite materializar una amenaza.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        33
+      ]
+    }
+  },
+  {
+    "id": 90,
+    "week": 12,
+    "topic": "Ransomware",
+    "question": "¿Qué características se asocian al ransomware en las diapositivas?",
+    "options": [
+      "A. Puede cifrar archivos y limitar el acceso",
+      "B. Puede afectar otros equipos dentro de una red",
+      "C. Puede dirigirse a bases de datos e información confidencial",
+      "D. Es una herramienta legítima de recuperación automática",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "El ransomware compromete archivos y activos relevantes y puede extenderse a otros equipos.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        34
+      ]
+    }
+  },
+  {
+    "id": 91,
+    "week": 12,
+    "topic": "Phishing",
+    "question": "¿Qué características corresponden al phishing?",
+    "options": [
+      "A. Usar correos, llamadas o mensajes como canales",
+      "B. Suplantar a una institución de confianza",
+      "C. Consiste necesariamente en cifrar todos los archivos de la víctima",
+      "D. Intentar obtener contraseñas u otros datos sensibles",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El phishing engaña mediante suplantación y distintos medios de comunicación.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        35
+      ]
+    }
+  },
+  {
+    "id": 92,
+    "week": 12,
+    "topic": "Malware",
+    "question": "¿Qué describe al malware?",
+    "options": [
+      "A. Un sistema de autenticación empresarial por definición",
+      "B. Software malicioso diseñado para infiltrarse sin autorización",
+      "C. Una copia de seguridad legítima",
+      "D. Código que busca cumplir objetivos maliciosos",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El malware es software malicioso, no un mecanismo legítimo de protección.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        37
+      ]
+    }
+  },
+  {
+    "id": 93,
+    "week": 12,
+    "topic": "Pentesting",
+    "question": "¿Qué afirmaciones describen las pruebas de penetración autorizadas?",
+    "options": [
+      "A. Deben realizarse necesariamente sin autorización",
+      "B. Buscan reemplazar las copias de seguridad",
+      "C. Son ataques controlados para comprobar medidas de seguridad",
+      "D. Permiten identificar áreas vulnerables",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El pentesting es una evaluación controlada de la protección para orientar mejoras.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        41
+      ]
+    }
+  },
+  {
+    "id": 94,
+    "week": 12,
+    "topic": "Respaldos y acceso",
+    "question": "¿Qué medidas recomienda la presentación para proteger datos?",
+    "options": [
+      "A. Compartir las credenciales entre todos los empleados",
+      "B. Contraseñas seguras y complejas",
+      "C. Copias de seguridad frecuentes",
+      "D. Cifrado y acceso limitado a personas autorizadas",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Respaldos, control de acceso y contraseñas robustas son medidas expuestas en clase.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        41
+      ]
+    }
+  },
+  {
+    "id": 95,
+    "week": 12,
+    "topic": "Medidas de protección",
+    "question": "¿Qué acciones aparecen entre las medidas de seguridad de la segunda parte de la presentación?",
+    "options": [
+      "A. Evaluar los riesgos",
+      "B. Configurar y usar firewall",
+      "C. Contar con personal capacitado",
+      "D. Desactivar todos los controles de tráfico",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "La clase recomienda evaluar riesgos, controlar tráfico y mantener personal competente.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        42
+      ]
+    }
+  },
+  {
+    "id": 96,
+    "week": 12,
+    "topic": "Factor humano",
+    "question": "¿Qué práctica recomienda el material para reducir riesgos humanos?",
+    "options": [
+      "A. Eliminar el control de acceso",
+      "B. Evitar capacitar a los empleados",
+      "C. Compartir contraseñas por canales públicos",
+      "D. Permitir que cualquier empleado consulte todos los datos sensibles",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      4
+    ],
+    "noneOption": 4,
+    "explanation": "El material recomienda capacitación y controles de acceso; ninguna alternativa es una medida adecuada.",
+    "source": {
+      "archivo": "(12-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        41,
+        42,
+        49
+      ]
+    }
+  },
+  {
+    "id": 97,
+    "week": 13,
+    "topic": "Gestión de riesgos",
+    "question": "¿Qué acciones conforman la gestión de riesgos de una startup?",
+    "options": [
+      "A. Evaluar riesgos",
+      "B. Identificar amenazas potenciales",
+      "C. Esperar a que todos los riesgos se materialicen antes de actuar",
+      "D. Mitigar efectos y proteger la sostenibilidad",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Gestionar riesgos implica anticipar, analizar y reducir impactos.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        13
+      ]
+    }
+  },
+  {
+    "id": 98,
+    "week": 13,
+    "topic": "Tipos de riesgos",
+    "question": "¿Qué tipos de riesgos se mencionan en la clase?",
+    "options": [
+      "A. Financieros",
+      "B. Operativos y tecnológicos",
+      "C. Legales y de mercado",
+      "D. Ambientales",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Todos aparecen como tipos de riesgo de una startup.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        13
+      ]
+    }
+  },
+  {
+    "id": 99,
+    "week": 13,
+    "topic": "Apetito de riesgo",
+    "question": "¿Qué describe el apetito de riesgo?",
+    "options": [
+      "A. El impacto efectivo de un incidente pasado",
+      "B. Grado de incertidumbre que se acepta a cambio de una recompensa",
+      "C. La ausencia total de incertidumbre",
+      "D. Cantidad de dinero ya perdido",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1
+    ],
+    "noneOption": 4,
+    "explanation": "El apetito refleja la disposición a asumir incertidumbre a cambio de una recompensa.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        14
+      ]
+    }
+  },
+  {
+    "id": 100,
+    "week": 13,
+    "topic": "Tolerancia y umbral",
+    "question": "¿Qué afirmaciones coinciden con la terminología de la diapositiva?",
+    "options": [
+      "A. La tolerancia significa que todo riesgo debe ignorarse",
+      "B. El umbral se expresa como un nivel de riesgo relacionado con costo, tiempo u otras variables",
+      "C. La tolerancia es la cantidad de riesgo aceptable para un interesado",
+      "D. El umbral es siempre idéntico al costo real del proyecto",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "El material distingue cantidad aceptable y nivel o límite expresado mediante variables del proyecto.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        14
+      ]
+    }
+  },
+  {
+    "id": 101,
+    "week": 13,
+    "topic": "Riesgo positivo y negativo",
+    "question": "¿Qué afirmaciones son correctas sobre los riesgos positivos y negativos?",
+    "options": [
+      "A. Los positivos son oportunidades que pueden favorecerlo",
+      "B. Se busca minimizar amenazas y maximizar oportunidades",
+      "C. Todos los riesgos son exclusivamente amenazas",
+      "D. Los negativos pueden impedir el éxito del proyecto",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La clase considera tanto amenazas como oportunidades.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        15
+      ]
+    }
+  },
+  {
+    "id": 102,
+    "week": 13,
+    "topic": "Plan de riesgos",
+    "question": "¿Qué pasos integran el plan de gestión de riesgos?",
+    "options": [
+      "A. Monitoreo y control",
+      "B. Identificación",
+      "C. Análisis y evaluación",
+      "D. Desarrollo de estrategias",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La presentación ordena el proceso en esos cuatro pasos.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        16
+      ]
+    }
+  },
+  {
+    "id": 103,
+    "week": 13,
+    "topic": "Planificación",
+    "question": "¿Qué preguntas conviene resolver al planificar la gestión de riesgos?",
+    "options": [
+      "A. Cómo eliminar toda incertidumbre de manera garantizada",
+      "B. Cómo se priorizarán",
+      "C. Con qué frecuencia se hará seguimiento",
+      "D. Quiénes identificarán los riesgos",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Se definen responsables, criterios de priorización y frecuencia de seguimiento.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        16,
+        20
+      ]
+    }
+  },
+  {
+    "id": 104,
+    "week": 13,
+    "topic": "Caso delivery",
+    "question": "En el ejemplo de delivery sostenible, ¿qué acciones se proponen?",
+    "options": [
+      "A. Diversificar ingresos y reducir costos ante problemas financieros",
+      "B. Ignorar las obligaciones legales",
+      "C. Optimizar rutas y logística ante atrasos",
+      "D. Diferenciarse y fidelizar frente a competencia agresiva",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La tabla relaciona cada amenaza con medidas correctivas específicas.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        17
+      ]
+    }
+  },
+  {
+    "id": 105,
+    "week": 13,
+    "topic": "Herramientas",
+    "question": "¿Cuáles son herramientas de gestión de riesgos mencionadas en clase?",
+    "options": [
+      "A. Análisis FODA",
+      "B. Listas de verificación",
+      "C. Diagrama de Ishikawa",
+      "D. Matriz de riesgos y mapa de calor",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Las cuatro alternativas se incluyen junto con software de gestión de riesgos.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        18
+      ]
+    }
+  },
+  {
+    "id": 106,
+    "week": 13,
+    "topic": "Caso e-commerce",
+    "question": "Si una tienda en línea teme caídas de servidor en eventos de alto tráfico, ¿qué medida propone la presentación?",
+    "options": [
+      "A. Contratar hosting de mayor capacidad",
+      "B. Eliminar el seguimiento de incidentes",
+      "C. Contar con soporte 24/7",
+      "D. Reducir deliberadamente la capacidad del servidor",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "El caso identifica la caída como amenaza y propone capacidad y soporte.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        18
+      ]
+    }
+  },
+  {
+    "id": 107,
+    "week": 13,
+    "topic": "Evitar",
+    "question": "Una startup decide no lanzar un producto mientras su regulación no sea clara. ¿Qué estrategia ejemplifica?",
+    "options": [
+      "A. Aceptar",
+      "B. Mitigar mediante seguro",
+      "C. Transferir",
+      "D. Evitar",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "Evitar consiste en eliminar la causa o la exposición al riesgo, como no lanzar el producto.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        19
+      ]
+    }
+  },
+  {
+    "id": 108,
+    "week": 13,
+    "topic": "Mitigar",
+    "question": "¿Cuáles acciones son ejemplos de mitigación del material?",
+    "options": [
+      "A. Operar sin modificar la exposición al riesgo",
+      "B. Invertir en bicicletas de mayor durabilidad",
+      "C. Diversificar proveedores para evitar desabastecimiento",
+      "D. Contratar un seguro contra robos como transferencia",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "Mitigar reduce el impacto o exposición; los ejemplos son diversificación y mayor durabilidad.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        19
+      ]
+    }
+  },
+  {
+    "id": 109,
+    "week": 13,
+    "topic": "Transferir",
+    "question": "¿Qué acciones corresponden a transferir riesgos?",
+    "options": [
+      "A. Contratar un seguro contra robos",
+      "B. Asumir íntegramente el riesgo sin involucrar terceros",
+      "C. Eliminar por completo la causa del riesgo",
+      "D. Asignar a terceros parte de la carga del riesgo mediante un seguro",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La transferencia desplaza parte de las consecuencias a un tercero.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        19
+      ]
+    }
+  },
+  {
+    "id": 110,
+    "week": 13,
+    "topic": "Aceptar",
+    "question": "Una startup reconoce un riesgo y opera con un margen financiero de seguridad para afrontarlo. ¿Qué estrategia describe el ejemplo de clase?",
+    "options": [
+      "A. Transferir",
+      "B. Eliminar",
+      "C. Aceptar",
+      "D. Evitar",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "Aceptar implica asumir el riesgo y prepararse para afrontarlo.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        19
+      ]
+    }
+  },
+  {
+    "id": 111,
+    "week": 13,
+    "topic": "Matriz de riesgos",
+    "question": "¿Qué variables combina la matriz de gestión de riesgos del material?",
+    "options": [
+      "A. Costo real y costo planificado",
+      "B. TIR y VAN",
+      "C. Ingresos y egresos",
+      "D. Confidencialidad e integridad",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      4
+    ],
+    "noneOption": 4,
+    "explanation": "La matriz combina probabilidad e impacto; ninguna alternativa A-D corresponde.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        21,
+        22,
+        23
+      ]
+    }
+  },
+  {
+    "id": 112,
+    "week": 13,
+    "topic": "Probabilidad",
+    "question": "¿Qué fuentes pueden apoyar la estimación de probabilidad de riesgos?",
+    "options": [
+      "A. Juicio de expertos",
+      "B. Estadísticas de riesgos similares",
+      "C. Únicamente preferencias estéticas del equipo",
+      "D. Información histórica",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La diapositiva cita información histórica, datos estadísticos y expertos.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        22
+      ]
+    }
+  },
+  {
+    "id": 113,
+    "week": 13,
+    "topic": "Impacto",
+    "question": "¿Qué describe el impacto de un riesgo?",
+    "options": [
+      "A. Se relaciona con las restricciones del proyecto",
+      "B. Efecto sobre los objetivos del proyecto",
+      "C. Es exactamente lo mismo que probabilidad de ocurrencia",
+      "D. Puede ser positivo o negativo",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El impacto refleja consecuencias sobre los objetivos, no la posibilidad de que el riesgo ocurra.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        22
+      ]
+    }
+  },
+  {
+    "id": 114,
+    "week": 13,
+    "topic": "Lectura de matriz",
+    "question": "En la matriz numérica mostrada, ¿qué combinaciones corresponden a las celdas indicadas?",
+    "options": [
+      "A. Probabilidad alta e impacto alto: 9",
+      "B. Probabilidad baja e impacto bajo: 9",
+      "C. Probabilidad media e impacto medio: 5",
+      "D. Probabilidad alta e impacto alto: 1",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La cuadrícula de clase asigna 1 a alta-alta, 5 a media-media y 9 a baja-baja.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        21,
+        23
+      ]
+    }
+  },
+  {
+    "id": 115,
+    "week": 13,
+    "topic": "Priorización",
+    "question": "¿Qué elementos ayudan a documentar y clasificar riesgos en la matriz mostrada?",
+    "options": [
+      "A. Probabilidad e impacto",
+      "B. Solo el nombre del producto",
+      "C. Posible resultado y síntomas",
+      "D. Respuesta y responsable",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La matriz registra evaluación, consecuencias, respuesta y responsable, entre otros campos.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        23,
+        24
+      ]
+    }
+  },
+  {
+    "id": 116,
+    "week": 13,
+    "topic": "Caso EdTech",
+    "question": "¿Qué riesgos se clasifican con impacto alto y probabilidad alta en la solución del caso educativo?",
+    "options": [
+      "A. Problemas financieros",
+      "B. Competencia agresiva",
+      "C. Dependencia de una sola tecnología, clasificada con probabilidad alta",
+      "D. Bajo nivel de adopción",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "El caso asigna impacto alto a los cuatro; dependencia tecnológica tiene probabilidad media.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        25,
+        27
+      ]
+    }
+  },
+  {
+    "id": 117,
+    "week": 13,
+    "topic": "Dependencia tecnológica",
+    "question": "¿Qué respuestas propone la solución ante la dependencia de un único proveedor cloud?",
+    "options": [
+      "A. Establecer SLA con penalidades ante fallas",
+      "B. Aumentar la dependencia de un solo proveedor",
+      "C. Eliminar todas las copias de seguridad",
+      "D. Diversificar infraestructura con enfoque multinube",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La solución combina mitigación por diversificación y transferencia contractual mediante SLA.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        27,
+        28
+      ]
+    }
+  },
+  {
+    "id": 118,
+    "week": 13,
+    "topic": "Competencia y adopción",
+    "question": "¿Qué acciones recomienda la solución del caso EdTech?",
+    "options": [
+      "A. Fortalecer la propuesta de valor diferenciada por IA frente a competidores",
+      "B. Evitar toda demostración de valor al cliente",
+      "C. Realizar programas piloto en colegios para reducir resistencia",
+      "D. Capacitar al profesorado y brindar soporte",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "noneOption": 4,
+    "explanation": "La propuesta diferencia el producto y facilita la adopción mediante pilotos y capacitación.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        28
+      ]
+    }
+  },
+  {
+    "id": 119,
+    "week": 13,
+    "topic": "Riesgo financiero",
+    "question": "¿Qué acciones propone el caso EdTech para reducir la dependencia de una única ronda de inversión?",
+    "options": [
+      "A. Buscar capital adicional antes de agotar el inicial",
+      "B. Depender exclusivamente de la ronda original",
+      "C. Diversificar fuentes de financiación e ingresos",
+      "D. Suspender toda búsqueda de financiación",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "noneOption": 4,
+    "explanation": "La búsqueda anticipada y diversificación reducen la exposición financiera.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        28
+      ]
+    }
+  },
+  {
+    "id": 120,
+    "week": 13,
+    "topic": "Seguimiento continuo",
+    "question": "¿Cuál de las siguientes es una práctica adecuada de gestión de riesgos según la conclusión de clase?",
+    "options": [
+      "A. Ignorar la aparición de nuevas amenazas durante la operación",
+      "B. Eliminar el plan después de identificar amenazas",
+      "C. Asignar siempre igual prioridad sin considerar probabilidad e impacto",
+      "D. Revisar riesgos únicamente cuando el negocio haya fracasado",
+      "E. N.A. (Ninguna de las anteriores)"
+    ],
+    "answer": [
+      4
+    ],
+    "noneOption": 4,
+    "explanation": "El material propone seguimiento constante, priorización y respuestas efectivas; ninguna alternativa es adecuada.",
+    "source": {
+      "archivo": "(13-1) MatClase-1-FEBTIII-Seguridad de Información.pdf",
+      "paginas": [
+        16,
+        35
+      ]
+    }
+  }
+]

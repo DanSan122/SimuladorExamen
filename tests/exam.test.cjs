@@ -40,15 +40,16 @@ test('every page has valid local links and syntactically valid scripts', () => {
         }
         for (const match of html.matchAll(/(?:src|href)="([^"#]+)"/g)) {
             if (/^(?:\/|https?:|data:)/.test(match[1])) continue;
-            assert.ok(fs.existsSync(path.resolve(path.dirname(file), match[1])), `${file}: ${match[1]}`);
+            const [pathname] = match[1].split('?');
+            assert.ok(fs.existsSync(path.resolve(path.dirname(file), pathname)), `${file}: ${match[1]}`);
         }
     }
 });
 test('shared engine completes, restarts from cache and expires once', async () => {
     class Element {
-        constructor() { this.style = {}; this.children = []; this.classList = { add() {}, remove() {} }; }
+        constructor() { this.style = {}; this.children = []; this.events = {}; this.classList = { toggle() {} }; }
         appendChild(child) { this.children.push(child); }
-        addEventListener() {}
+        addEventListener(type, listener) { this.events[type] = listener; }
         setAttribute() {}
         set innerHTML(value) { this.html = value; this.children = []; }
         get innerHTML() { return this.html; }
@@ -82,4 +83,27 @@ test('shared engine completes, restarts from cache and expires once', async () =
     vm.runInContext('showResults()', sandbox);
     assert.equal(elements.get('results').children.length, count);
     assert.equal(interval, null);
+
+    const blockBank = require('../formacion-empresas-iii/preguntas-bloque-2.json');
+    assert.equal(core.validateQuestions(blockBank).length, 120);
+    sandbox.blockQuestion = blockBank[0];
+    vm.runInContext('selectedQuestions = [blockQuestion]; userAnswers = [null]; finished = false; deadline = null; currentQuestionIndex = 0; renderQuiz()', sandbox);
+    const question = elements.get('quiz-container').children[0];
+    const options = question.children.find(child => child.className === 'options').children.map(child => child.children[0]);
+    const next = question.children.at(-1).children[0];
+    const select = index => { options[index].checked = true; options[index].events.change(); };
+    assert.equal(options[0].type, 'checkbox');
+    assert.equal(next.disabled, true);
+    select(2);
+    select(1);
+    assert.equal(vm.runInContext('ExamCore.isCorrectAnswer([2, 1], userAnswers[0])', sandbox), true);
+    select(4);
+    assert.equal(options[1].checked, false);
+    assert.equal(options[2].checked, false);
+    select(1);
+    assert.equal(options[4].checked, false);
+    assert.equal(vm.runInContext('ExamCore.isCorrectAnswer(blockQuestion.answer, userAnswers[0])', sandbox), false);
+    options[1].checked = false;
+    options[1].events.change();
+    assert.equal(next.disabled, true);
 });

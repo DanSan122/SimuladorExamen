@@ -129,7 +129,7 @@ button, a { touch-action: manipulation; }
 .option-item:hover { background: #1c2b3c; border-color: #627b94; transform: none; }
 .option-item.selected, .option-item:has(input:checked) { background: #18382f; border-color: var(--ui-accent); color: #e0fff0; }
 .option-item:focus-within { outline: 2px solid #b7e4ff; outline-offset: 3px; }
-.option-item input[type="radio"] { flex-shrink: 0; width: 18px; height: 18px; margin: 0; transform: none; accent-color: var(--ui-accent); }
+.option-item input:is([type="radio"], [type="checkbox"]) { flex-shrink: 0; width: 18px; height: 18px; margin: 0; transform: none; accent-color: var(--ui-accent); }
 .option-item label { flex: 1; padding: 17px 0; font-size: .96rem; line-height: 1.6; }
 label.option-item { padding: 17px 18px; cursor: pointer; }
 .option-row { display: flex; align-items: center; gap: 13px; }

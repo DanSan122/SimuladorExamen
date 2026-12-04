@@ -485,12 +485,21 @@
         <div id="timer">Tiempo: 20:00</div>
     </div>
     <p class="eyebrow">Sesión de práctica</p>
-    <h1>Formación de Empresas III</h1>
-    <div id="loading">Cargando preguntas...</div>
+    <h1 id="exam-title">Formación de Empresas III</h1>
+    <div id="loading" role="status">Cargando preguntas...</div>
     <div id="quiz-container" style="display:none;"></div>
     <button id="submit-btn" style="display:none;">Verificar Respuestas</button>
     <div id="results" class="result" style="display:none;"></div>
 
+    <script>
+        const block = new URLSearchParams(window.location.search).get('bloque');
+        if (block === '1' || block === '2') {
+            const title = `Formación de Empresas III · Bloque ${block}`;
+            document.title = title;
+            document.getElementById('exam-title').textContent = title;
+            document.body.dataset.questionBank = `./preguntas-bloque-${block}.json`;
+        }
+    </script>
     <script defer src="../assets/exam-core.js"></script>
     <script defer src="../assets/exam.js"></script>
 

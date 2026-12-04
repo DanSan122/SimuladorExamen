@@ -11,9 +11,16 @@ let userAnswers = [];
         async function loadQuestions() {
             try {
                 if (!allQuestions.length) {
-                    const response = await fetch('./preguntas.json');
+                    const questionBank = document.body.dataset.questionBank;
+                    const response = await fetch(questionBank || './preguntas.json');
                     if (!response.ok) throw new Error(`Error HTTP: ${response.status}`);
-                    allQuestions = ExamCore.validateQuestions(await response.json());
+                    const questions = await response.json();
+                    if (questionBank && Array.isArray(questions) && questions.length === 0) {
+                        document.getElementById('loading').textContent = 'Las preguntas de este bloque aún no están disponibles.';
+                        document.getElementById('timer').style.display = 'none';
+                        return;
+                    }
+                    allQuestions = ExamCore.validateQuestions(questions);
                 }
                 selectedQuestions = ExamCore.selectQuestions(allQuestions, 20);
                 finished = false;
@@ -59,6 +66,7 @@ let userAnswers = [];
             }
 
             const q = selectedQuestions[currentQuestionIndex];
+            const multiple = Array.isArray(q.answer);
             const questionDiv = document.createElement('div');
             questionDiv.className = 'question';
 
@@ -79,37 +87,47 @@ let userAnswers = [];
 
             const optionsDiv = document.createElement('div');
             optionsDiv.className = 'options';
-            optionsDiv.setAttribute('role', 'radiogroup');
+            optionsDiv.setAttribute('role', multiple ? 'group' : 'radiogroup');
             optionsDiv.setAttribute('aria-label', q.question);
 
+            const inputs = [];
             q.options.forEach((option, optIndex) => {
                 const optionDiv = document.createElement('div');
                 optionDiv.className = 'option-item';
 
-                const radio = document.createElement('input');
-                radio.type = 'radio';
-                radio.name = `current-question`;
-                radio.value = optIndex;
-                radio.id = `opt${optIndex}`;
+                const input = document.createElement('input');
+                input.type = multiple ? 'checkbox' : 'radio';
+                input.name = 'current-question';
+                input.value = optIndex;
+                input.id = `opt${optIndex}`;
+                inputs.push(input);
 
                 const label = document.createElement('label');
                 label.htmlFor = `opt${optIndex}`;
                 label.textContent = option;
 
-                optionDiv.appendChild(radio);
+                optionDiv.appendChild(input);
                 optionDiv.appendChild(label);
                 optionsDiv.appendChild(optionDiv);
 
-                radio.addEventListener('change', () => {
+                input.addEventListener('change', () => {
                     updateTimer();
                     if (finished) return;
-                    userAnswers[currentQuestionIndex] = optIndex;
-                    document.querySelectorAll('.option-item').forEach(item => item.classList.remove('selected'));
-                    optionDiv.classList.add('selected');
-
-                    const nextBtn = document.getElementById('next-btn');
-                    nextBtn.disabled = false;
-                    nextBtn.classList.remove('disabled');
+                    let answer = optIndex;
+                    if (multiple) {
+                        if (input.checked && q.noneOption !== undefined) {
+                            if (optIndex === q.noneOption) {
+                                inputs.forEach(optionInput => { optionInput.checked = optionInput === input; });
+                            } else {
+                                inputs[q.noneOption].checked = false;
+                            }
+                        }
+                        const checked = inputs.flatMap((optionInput, index) => optionInput.checked ? [index] : []);
+                        answer = checked.length ? checked : null;
+                    }
+                    userAnswers[currentQuestionIndex] = answer;
+                    nextBtn.disabled = answer === null;
+                    nextBtn.classList.toggle('disabled', nextBtn.disabled);
                 });
             });
 
@@ -132,6 +150,13 @@ let userAnswers = [];
 
             questionDiv.appendChild(headerDiv);
             questionDiv.appendChild(questionText);
+            if (multiple) {
+                const hint = document.createElement('p');
+                hint.className = 'subtitle';
+                hint.textContent = q.noneOption === undefined ? 'Selecciona todas las opciones correctas.' :
+                    'Selecciona todas las opciones correctas. Marca N.A. solo si ninguna de las demás opciones es correcta.';
+                questionDiv.appendChild(hint);
+            }
             questionDiv.appendChild(optionsDiv);
             questionDiv.appendChild(nextButtonDiv);
             container.appendChild(questionDiv);
@@ -166,7 +191,7 @@ let userAnswers = [];
             let correctCount = 0;
 
             selectedQuestions.forEach((q, index) => {
-                if (userAnswers[index] === q.answer) {
+                if (ExamCore.isCorrectAnswer(q.answer, userAnswers[index])) {
                     correctCount++;
                 }
             });
@@ -206,8 +231,9 @@ let userAnswers = [];
             `;
 
             selectedQuestions.forEach((q, index) => {
-                const isCorrect = userAnswers[index] === q.answer;
+                const isCorrect = ExamCore.isCorrectAnswer(q.answer, userAnswers[index]);
                 const userAnswer = userAnswers[index];
+                const formatAnswer = answer => ExamCore.escapeHtml([answer].flat().map(option => q.options[option]).join(' · '));
 
                 const reviewDiv = document.createElement('div');
                 reviewDiv.className = `question-review ${isCorrect ? 'correct-review' : 'incorrect-review'}`;
@@ -224,10 +250,10 @@ let userAnswers = [];
                     </div>
                     <div class="review-answers">
                         ${userAnswer !== null ?
-                            `<p class="user-answer"><strong>Tu respuesta:</strong> <span class="${isCorrect ? 'correct-answer' : 'wrong-answer'}">${ExamCore.escapeHtml(q.options[userAnswer])}</span></p>` :
+                            `<p class="user-answer"><strong>Tu respuesta:</strong> <span class="${isCorrect ? 'correct-answer' : 'wrong-answer'}">${formatAnswer(userAnswer)}</span></p>` :
                             `<p class="user-answer"><strong>Tu respuesta:</strong> <span class="no-answer">No respondida</span></p>`
                         }
-                        <p class="correct-answer-text"><strong>Respuesta correcta:</strong> <span class="correct-answer">${ExamCore.escapeHtml(q.options[q.answer])}</span></p>
+                        <p class="correct-answer-text"><strong>Respuesta correcta:</strong> <span class="correct-answer">${formatAnswer(q.answer)}</span></p>
                     </div>
                 `;
 
@@ -269,4 +295,3 @@ let userAnswers = [];
         }
 
         window.addEventListener('DOMContentLoaded', loadQuestions);
-    
